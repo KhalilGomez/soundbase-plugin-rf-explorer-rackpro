@@ -1,0 +1,37 @@
+{
+  "name": "soundbase-plugin-rf-explorer-rackpro",
+  "version": "0.1.3",
+  "description": "SoundBase plugin for the RF Venue RF Explorer RackPRO spectrum analyzer over USB.",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KhalilGomez/soundbase-plugin-rf-explorer-rackpro.git"
+  },
+  "license": "BUSL-1.1",
+  "type": "module",
+  "main": "main.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node main.js",
+    "test": "node --test __tests__/rackpro.test.js",
+    "doctor": "node scripts/doctor.mjs",
+    "manifest": "node scripts/validate-manifest.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "bump": "node scripts/bump-version.mjs",
+    "pack:release": "node scripts/pack-release.mjs"
+  },
+  "dependencies": {
+    "@soundbase/plugin-contract": "^0.12.2",
+    "@soundbase/plugin-shell": "^0.12.2",
+    "serialport": "13.0.0"
+  },
+  "soundbase": {
+    "template": {
+      "name": "soundbase-plugin-template",
+      "version": "1.0.15"
+    },
+    "generatedFrom": "7f3cd7f23533d5c769f70e8d17eb91dcc4a43a07"
+  }
+}
